@@ -29,7 +29,7 @@ def simulate_scan():
 def display_menu():
     """Exibe o menu no terminal."""
     print("=" * 50)
-    print(" ☁️  VISUALIZADOR DE REDES WI-FI (GITHUB CODESPACES) ")
+    print(" ☁️  VISUALIZADOR DE REDES WI-FI ")
     print("=" * 50)
     
     for i, item in enumerate(MOCK_WIFI_DB, 1):
